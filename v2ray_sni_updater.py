@@ -1098,8 +1098,8 @@ def main():
         print(f"[+] Extra SNIs (clone without re-test): {', '.join(extra_snis) if extra_snis else 'none'}")
     # default demonstrative extra when none supplied and primary is speedtest.net
     if not extra_snis and custom_sni.lower() == "speedtest.net":
-        extra_snis = ["ekb.eg"]
-        print(f"[+] Auto extra SNI clone: ekb.eg (exact copy, different SNI)")
+        extra_snis = ["mab.etisalat.com.eg"]
+        print(f"[+] Auto extra SNI clone: mab.etisalat.com.eg (exact copy, different SNI)")
 
     # --- Fetch ---
     all_links = []
