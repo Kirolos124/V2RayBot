@@ -314,7 +314,7 @@ def build_outbound(link, custom_sni, idx, force_sni=False, allow_plain=False):
     With allow_plain=True, non-TLS vmess/vless and ss:// links are also
     accepted and tested as-is (modified_link == original link).
     sni_is_custom=True means the node was tested WITH custom_sni
-    (qualifies for the dedicated speedtest.net file).
+    (qualifies for the dedicated mab.etisalat.com.eg file).
 
     SNI policy:
       - TLS nodes: server_name overwritten with custom_sni (the tool's purpose).
@@ -1068,7 +1068,7 @@ def main():
             input_urls = [DEFAULT_SOURCE_URL]
         print(f"[+] Using SNI: {custom_sni}")
     else:
-        custom_sni = input("[?] Enter target SNI (e.g. speedtest.net): ").strip()
+        custom_sni = input("[?] Enter target SNI (e.g. mab.etisalat.com.eg): ").strip()
         while not custom_sni:
             custom_sni = input("[!] SNI cannot be empty. Enter target SNI: ").strip()
         url_input = input(f"[?] Enter URL(s), comma-separated, or a .txt file [Default: {DEFAULT_SOURCE_URL}]: ").strip()
@@ -1096,10 +1096,10 @@ def main():
                 deduped.append(s)
         extra_snis = deduped
         print(f"[+] Extra SNIs (clone without re-test): {', '.join(extra_snis) if extra_snis else 'none'}")
-    # default demonstrative extra when none supplied and primary is speedtest.net
-    if not extra_snis and custom_sni.lower() == "speedtest.net":
-        extra_snis = ["mab.etisalat.com.eg"]
-        print(f"[+] Auto extra SNI clone: mab.etisalat.com.eg (exact copy, different SNI)")
+    # default demonstrative extra when none supplied and primary is mab.etisalat.com.eg
+    if not extra_snis and custom_sni.lower() == "mab.etisalat.com.eg":
+        extra_snis = ["ekb.eg"]
+        print(f"[+] Auto extra SNI clone: ekb.eg (exact copy, different SNI)")
 
     # --- Fetch ---
     all_links = []
