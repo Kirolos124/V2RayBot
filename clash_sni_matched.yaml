@@ -19,53 +19,48 @@
   "proxies": [
     {
       "name": "m0",
-      "type": "vmess",
-      "server": "188.166.81.135",
-      "port": 1270,
+      "type": "vless",
+      "server": "196.198.111.212",
+      "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto"
+      "client-fingerprint": "edge",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "m1",
-      "type": "vmess",
-      "server": "162.251.61.46",
-      "port": 1270,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto"
-    },
-    {
-      "name": "m2",
-      "type": "vmess",
-      "server": "avgobeat.org",
-      "port": 443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/linkvws"
+      "type": "vless",
+      "server": "138.124.86.230",
+      "port": 48115,
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "138-124-86-230-sslip-io"
       },
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
-      "alterId": 0,
-      "cipher": "auto"
+      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    },
+    {
+      "name": "m2",
+      "type": "vless",
+      "server": "103.246.248.3",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
     },
     {
       "name": "m3",
       "type": "vmess",
-      "server": "169.197.142.68",
+      "server": "162.19.82.57",
       "port": 1270,
       "network": "tcp",
       "tls": true,
@@ -79,43 +74,7 @@
     {
       "name": "m4",
       "type": "vmess",
-      "server": "v2ray1.dozapp.xyz",
-      "port": 8443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/lMnsZUN4/",
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "alterId": 0,
-      "cipher": "auto"
-    },
-    {
-      "name": "m5",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m6",
-      "type": "vmess",
-      "server": "91.134.35.72",
+      "server": "188.166.81.135",
       "port": 1270,
       "network": "tcp",
       "tls": true,
@@ -125,6 +84,34 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
       "cipher": "auto"
+    },
+    {
+      "name": "m5",
+      "type": "vless",
+      "server": "196.240.125.18",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m6",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl"
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
     },
     {
       "name": "m7",
@@ -144,7 +131,7 @@
     {
       "name": "m8",
       "type": "vmess",
-      "server": "46.105.222.155",
+      "server": "169.197.142.68",
       "port": 1270,
       "network": "tcp",
       "tls": true,
@@ -157,54 +144,61 @@
     },
     {
       "name": "m9",
-      "type": "vless",
-      "server": "rfiwnhkq.easyiran.org",
+      "type": "vmess",
+      "server": "v2ray1.dozapp.xyz",
       "port": 8443,
       "network": "ws",
       "ws-opts": {
-        "path": "/",
-        "headers": {
-          "Host": "rfiwnhkq.easyiran.org"
-        }
+        "path": "/lMnsZUN4/"
       },
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "355c2d4c-5fc8-4a12-b8b7-a08dc787e87a"
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "alterId": 0,
+      "cipher": "auto"
     },
     {
       "name": "m10",
-      "type": "trojan",
-      "server": "t2w2t2w2.bpca2026.top",
-      "port": 443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/images",
-        "headers": {
-          "Host": "t2w2t2w2.bpca2026.top"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    },
-    {
-      "name": "m11",
-      "type": "trojan",
-      "server": "sclass-c2.catcat321.com",
-      "port": 20003,
+      "type": "vmess",
+      "server": "23.162.152.127",
+      "port": 1270,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "cipher": "auto"
+    },
+    {
+      "name": "m11",
+      "type": "trojan",
+      "server": "173.234.15.84",
+      "port": 48994,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "Z5lvhmLqSc"
     },
     {
       "name": "m12",
+      "type": "vless",
+      "server": "199.102.217.41",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6"
+    },
+    {
+      "name": "m13",
       "type": "vless",
       "server": "138.124.86.230",
       "port": 48115,
@@ -217,22 +211,6 @@
       "skip-cert-verify": true,
       "client-fingerprint": "firefox",
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    },
-    {
-      "name": "m13",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
     },
     {
       "name": "m14",
@@ -253,6 +231,124 @@
     {
       "name": "m15",
       "type": "vless",
+      "server": "185.125.50.21",
+      "port": 2053,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m16",
+      "type": "vless",
+      "server": "94.159.98.82",
+      "port": 2053,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m17",
+      "type": "vmess",
+      "server": "46.105.222.157",
+      "port": 1270,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "cipher": "auto"
+    },
+    {
+      "name": "m18",
+      "type": "vless",
+      "server": "node-uk.connectsuite.org",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
+    },
+    {
+      "name": "m19",
+      "type": "trojan",
+      "server": "zhilegelian444.bpca2026.top",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/images",
+        "headers": {
+          "Host": "zhilegelian444.bpca2026.top"
+        }
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    },
+    {
+      "name": "m20",
+      "type": "trojan",
+      "server": "t2w2t2w2.bpca2026.top",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/images",
+        "headers": {
+          "Host": "t2w2t2w2.bpca2026.top"
+        }
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    },
+    {
+      "name": "m21",
+      "type": "vmess",
+      "server": "46.105.222.155",
+      "port": 1270,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "cipher": "auto"
+    },
+    {
+      "name": "m22",
+      "type": "vless",
+      "server": "nl.alpheratzz.org",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "alpn": [
+        "h2"
+      ],
+      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m23",
+      "type": "vless",
       "server": "196.240.125.227",
       "port": 8443,
       "network": "tcp",
@@ -267,7 +363,25 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m16",
+      "name": "m24",
+      "type": "vless",
+      "server": "185.178.208.167",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/api/v2/client/session/connect",
+        "headers": {
+          "Host": "sw-api.telemetryapi.org"
+        }
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "edge",
+      "uuid": "6bd1d88f-0a26-4d21-b325-15d85120b883"
+    },
+    {
+      "name": "m25",
       "type": "vless",
       "server": "209.126.77.206",
       "port": 443,
@@ -285,7 +399,7 @@
       "uuid": "04716e85-9051-f320-8d18-a6e4396b80ac"
     },
     {
-      "name": "m17",
+      "name": "m26",
       "type": "vless",
       "server": "static.237.152.62.46.clients.your-server.de",
       "port": 8009,
@@ -297,7 +411,7 @@
       "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
     },
     {
-      "name": "m18",
+      "name": "m27",
       "type": "vless",
       "server": "46.62.152.237",
       "port": 8009,
@@ -309,7 +423,7 @@
       "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
     },
     {
-      "name": "m19",
+      "name": "m28",
       "type": "vless",
       "server": "xray-fqer2v7f-workspace-v5kuc1.cloady.io",
       "port": 443,
@@ -327,7 +441,7 @@
       "uuid": "04716e85-9051-f320-8d18-a6e4396b80ac"
     },
     {
-      "name": "m20",
+      "name": "m29",
       "type": "vless",
       "server": "191.217.215.228",
       "port": 2096,
@@ -345,7 +459,7 @@
       "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
     },
     {
-      "name": "m21",
+      "name": "m30",
       "type": "vless",
       "server": "167.17.70.66",
       "port": 443,
@@ -360,7 +474,7 @@
       "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
     },
     {
-      "name": "m22",
+      "name": "m31",
       "type": "vless",
       "server": "167.17.70.66",
       "port": 443,
@@ -378,19 +492,40 @@
       "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
     },
     {
-      "name": "m23",
+      "name": "m32",
       "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
-      "network": "tcp",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl"
+      },
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
-      "client-fingerprint": "edge",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
     },
     {
-      "name": "m24",
+      "name": "m33",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl",
+        "headers": {
+          "Host": "fr-free.fastestrelay.com"
+        }
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "qq",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
+    },
+    {
+      "name": "m34",
       "type": "vless",
       "server": "196.240.125.18",
       "port": 8443,
@@ -403,7 +538,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m25",
+      "name": "m35",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -416,7 +551,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m26",
+      "name": "m36",
       "type": "vless",
       "server": "191.217.215.228",
       "port": 2096,
@@ -431,7 +566,7 @@
       "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
     },
     {
-      "name": "m27",
+      "name": "m37",
       "type": "vless",
       "server": "191.217.215.228",
       "port": 2096,
@@ -449,7 +584,31 @@
       "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
     },
     {
-      "name": "m28",
+      "name": "m38",
+      "type": "trojan",
+      "server": "47.250.84.25",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "5931134d1cde66bf83a54acdfebe7ab2"
+    },
+    {
+      "name": "m39",
+      "type": "trojan",
+      "server": "t07.emfast.top",
+      "port": 8620,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m40",
       "type": "trojan",
       "server": "sclass-c2.catcat321.com",
       "port": 20003,
@@ -461,31 +620,19 @@
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
     },
     {
-      "name": "m29",
-      "type": "vless",
-      "server": "216.106.185.158",
-      "port": 443,
+      "name": "m41",
+      "type": "trojan",
+      "server": "sclass-c2.catcat321.com",
+      "port": 20003,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
     },
     {
-      "name": "m30",
-      "type": "vless",
-      "server": "216.106.185.158",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m31",
+      "name": "m42",
       "type": "vless",
       "server": "216.106.187.170",
       "port": 443,
@@ -497,7 +644,7 @@
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
-      "name": "m32",
+      "name": "m43",
       "type": "vless",
       "server": "216.106.187.170",
       "port": 443,
@@ -509,31 +656,7 @@
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
-      "name": "m33",
-      "type": "vless",
-      "server": "216.106.187.170",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m34",
-      "type": "vless",
-      "server": "216.106.187.170",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m35",
+      "name": "m44",
       "type": "vless",
       "server": "66.163.113.9",
       "port": 443,
@@ -545,7 +668,7 @@
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
-      "name": "m36",
+      "name": "m45",
       "type": "vless",
       "server": "66.163.113.9",
       "port": 443,
@@ -557,37 +680,19 @@
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
-      "name": "m37",
+      "name": "m46",
       "type": "vless",
-      "server": "91.199.84.134",
+      "server": "103.246.248.3",
       "port": 443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
     },
     {
-      "name": "m38",
-      "type": "vless",
-      "server": "13.140.74.242",
-      "port": 443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/c54a815e676d9acc",
-        "headers": {
-          "Host": "xray-ikmqcro3-rapid-river-6.cloady.io"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
-    },
-    {
-      "name": "m39",
+      "name": "m47",
       "type": "vless",
       "server": "103.246.248.3",
       "port": 443,
@@ -599,7 +704,43 @@
       "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
     },
     {
-      "name": "m40",
+      "name": "m48",
+      "type": "vless",
+      "server": "103.246.248.3",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
+    },
+    {
+      "name": "m49",
+      "type": "vless",
+      "server": "103.246.248.3",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
+    },
+    {
+      "name": "m50",
+      "type": "vless",
+      "server": "103.246.248.3",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
+    },
+    {
+      "name": "m51",
       "type": "vless",
       "server": "38.107.234.57",
       "port": 8443,
@@ -614,22 +755,7 @@
       "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48"
     },
     {
-      "name": "m41",
-      "type": "vless",
-      "server": "38.107.234.57",
-      "port": 8443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/vless/"
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48"
-    },
-    {
-      "name": "m42",
+      "name": "m52",
       "type": "vless",
       "server": "rfiwnhkq.easyiran.org",
       "port": 8443,
@@ -647,22 +773,7 @@
       "uuid": "355c2d4c-5fc8-4a12-b8b7-a08dc787e87a"
     },
     {
-      "name": "m43",
-      "type": "vless",
-      "server": "167.17.70.66",
-      "port": 443,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/700gvl"
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
-    },
-    {
-      "name": "m44",
+      "name": "m53",
       "type": "vless",
       "server": "167.17.70.66",
       "port": 443,
@@ -680,7 +791,70 @@
       "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
     },
     {
-      "name": "m45",
+      "name": "m54",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl"
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
+    },
+    {
+      "name": "m55",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl"
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
+    },
+    {
+      "name": "m56",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl"
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
+    },
+    {
+      "name": "m57",
+      "type": "vless",
+      "server": "fr-free.fastestrelay.com",
+      "port": 443,
+      "network": "ws",
+      "ws-opts": {
+        "path": "/700gvl",
+        "headers": {
+          "Host": "fr-free.fastestrelay.com"
+        }
+      },
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "364D2D52-E61E-4E52-80EC-2BC6BDF15349"
+    },
+    {
+      "name": "m58",
       "type": "vless",
       "server": "fr-free.fastestrelay.com",
       "port": 443,
@@ -695,7 +869,7 @@
       "uuid": "43BCAE0A-10A6-4003-8615-BD510F4215BA"
     },
     {
-      "name": "m46",
+      "name": "m59",
       "type": "vless",
       "server": "fr-free.fastestrelay.com",
       "port": 443,
@@ -713,237 +887,270 @@
       "uuid": "43BCAE0A-10A6-4003-8615-BD510F4215BA"
     },
     {
-      "name": "m47",
-      "type": "vless",
-      "server": "91.107.182.189",
-      "port": 993,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/",
-        "headers": {
-          "Host": "hw8.iranichergh.com."
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "978d2a58-bd01-4b61-b953-dc8e66728460"
-    },
-    {
-      "name": "m48",
-      "type": "vless",
-      "server": "196.198.111.212",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m49",
-      "type": "vless",
-      "server": "196.198.111.212",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m50",
-      "type": "vless",
-      "server": "196.198.111.212",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m51",
-      "type": "vless",
-      "server": "196.198.111.212",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m52",
-      "type": "vless",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m53",
-      "type": "vless",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m54",
-      "type": "vless",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "edge",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m55",
-      "type": "vless",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m56",
-      "type": "vless",
-      "server": "46.62.152.237",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m57",
-      "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m58",
-      "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m59",
-      "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
       "name": "m60",
       "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
+      "server": "196.198.111.212",
+      "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
     },
     {
       "name": "m61",
       "type": "vless",
-      "server": "static.237.152.62.46.clients.your-server.de",
-      "port": 8009,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
-    },
-    {
-      "name": "m62",
-      "type": "vless",
-      "server": "196.240.125.18",
+      "server": "196.198.111.212",
       "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m62",
+      "type": "vless",
+      "server": "196.198.111.212",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision"
     },
     {
       "name": "m63",
       "type": "vless",
-      "server": "196.240.125.18",
+      "server": "196.198.111.212",
       "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "client-fingerprint": "chrome",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision"
     },
     {
       "name": "m64",
       "type": "vless",
-      "server": "196.240.125.18",
+      "server": "196.198.111.212",
       "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision"
     },
     {
       "name": "m65",
       "type": "vless",
+      "server": "196.198.111.212",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m66",
+      "type": "vless",
+      "server": "196.198.111.212",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m67",
+      "type": "vless",
+      "server": "196.198.111.212",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m68",
+      "type": "vless",
+      "server": "47.77.239.41",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "cb42c4e1-bf58-4236-b2ca-80683b1f2562",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m69",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m70",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m71",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m72",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m73",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m74",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m75",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m76",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m77",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m78",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m79",
+      "type": "vless",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "port": 8009,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+    },
+    {
+      "name": "m80",
+      "type": "vless",
+      "server": "196.240.125.18",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m81",
+      "type": "vless",
       "server": "196.240.125.18",
       "port": 8443,
       "network": "tcp",
@@ -955,99 +1162,67 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m66",
+      "name": "m82",
       "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m67",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m68",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m69",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m70",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m71",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m72",
-      "type": "vless",
-      "server": "196.240.125.226",
+      "server": "196.240.125.18",
       "port": 8443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "firefox",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m83",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m84",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m85",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m86",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
       "alpn": [
         "h2"
       ],
@@ -1055,7 +1230,23 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m73",
+      "name": "m87",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "alpn": [
+        "h2"
+      ],
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m88",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -1068,20 +1259,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m74",
-      "type": "vless",
-      "server": "196.240.125.226",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m75",
+      "name": "m89",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -1094,7 +1272,20 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m76",
+      "name": "m90",
+      "type": "vless",
+      "server": "196.240.125.226",
+      "port": 8443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "name": "m91",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -1107,7 +1298,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m77",
+      "name": "m92",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -1120,7 +1311,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m78",
+      "name": "m93",
       "type": "vless",
       "server": "196.240.125.226",
       "port": 8443,
@@ -1133,7 +1324,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m79",
+      "name": "m94",
       "type": "vless",
       "server": "leviko-ru0432.shopingggg.ir",
       "port": 8443,
@@ -1146,317 +1337,21 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m80",
-      "type": "vless",
-      "server": "185.125.50.21",
-      "port": 2053,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m81",
-      "type": "vless",
-      "server": "191.217.215.186",
-      "port": 2053,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m82",
-      "type": "vless",
-      "server": "191.217.215.186",
-      "port": 2053,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m83",
-      "type": "vless",
-      "server": "191.217.215.228",
-      "port": 2053,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m84",
-      "type": "vless",
-      "server": "191.217.215.228",
-      "port": 2096,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cdn/v3/live",
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
-    },
-    {
-      "name": "m85",
-      "type": "vless",
-      "server": "191.217.215.228",
-      "port": 2096,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cdn/v3/live",
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
-    },
-    {
-      "name": "m86",
-      "type": "vless",
-      "server": "191.217.215.228",
-      "port": 2096,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cdn/v3/live"
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
-    },
-    {
-      "name": "m87",
-      "type": "vless",
-      "server": "191.217.215.228",
-      "port": 2096,
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cdn/v3/live",
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        }
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
-    },
-    {
-      "name": "m88",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m89",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m90",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m91",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m92",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m93",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m94",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "name": "m95",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
+      "type": "vmess",
+      "server": "91.134.35.72",
+      "port": 1270,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "cipher": "auto"
     },
     {
       "name": "m96",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m97",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m98",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m99",
-      "type": "vless",
-      "server": "nl.alpheratzz.org",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2"
-      ],
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "name": "m100",
       "type": "vless",
       "server": "94.159.98.82",
       "port": 2053,
@@ -1469,7 +1364,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m101",
+      "name": "m97",
       "type": "vless",
       "server": "185.125.50.21",
       "port": 2053,
@@ -1482,7 +1377,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m102",
+      "name": "m98",
       "type": "vless",
       "server": "node-uk.connectsuite.org",
       "port": 8443,
@@ -1494,7 +1389,7 @@
       "uuid": "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
     },
     {
-      "name": "m103",
+      "name": "m99",
       "type": "vless",
       "server": "nl.alpheratzz.org",
       "port": 8443,
@@ -1510,7 +1405,7 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "name": "m104",
+      "name": "m100",
       "type": "vless",
       "server": "138.124.86.230",
       "port": 48115,
@@ -1525,79 +1420,7 @@
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
     },
     {
-      "name": "m105",
-      "type": "vless",
-      "server": "199.102.217.41",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6"
-    },
-    {
-      "name": "m106",
-      "type": "trojan",
-      "server": "47.250.84.25",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "password": "5931134d1cde66bf83a54acdfebe7ab2"
-    },
-    {
-      "name": "m107",
-      "type": "trojan",
-      "server": "sclass-c2.catcat321.com",
-      "port": 20003,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    },
-    {
-      "name": "m108",
-      "type": "vless",
-      "server": "198.46.152.61",
-      "port": 8444,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "20c84c6b-a290-4509-a61f-df91a053f6d6"
-    },
-    {
-      "name": "m109",
-      "type": "vless",
-      "server": "216.106.185.158",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m110",
-      "type": "vless",
-      "server": "66.163.113.197",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m111",
+      "name": "m101",
       "type": "trojan",
       "server": "218.102.165.5",
       "port": 27969,
@@ -1609,19 +1432,31 @@
       "password": "2229a0db-0fc1-4523-bc85-94c1c8dd3b83"
     },
     {
-      "name": "m112",
+      "name": "m102",
       "type": "trojan",
-      "server": "t07.emfast.top",
-      "port": 8620,
+      "server": "218.102.165.5",
+      "port": 16706,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+      "password": "2229a0db-0fc1-4523-bc85-94c1c8dd3b83"
     },
     {
-      "name": "m113",
+      "name": "m103",
+      "type": "trojan",
+      "server": "173.234.15.84",
+      "port": 48994,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "Z5lvhmLqSc"
+    },
+    {
+      "name": "m104",
       "type": "trojan",
       "server": "66.212.28.12",
       "port": 8620,
@@ -1633,7 +1468,43 @@
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
     },
     {
-      "name": "m114",
+      "name": "m105",
+      "type": "vless",
+      "server": "82.117.225.12",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
+    },
+    {
+      "name": "m106",
+      "type": "vless",
+      "server": "66.163.113.197",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
+    },
+    {
+      "name": "m107",
+      "type": "trojan",
+      "server": "matrix.phonicsindia.mobi",
+      "port": 48994,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "Z5lvhmLqSc"
+    },
+    {
+      "name": "m108",
       "type": "trojan",
       "server": "t07.emfast.top",
       "port": 8620,
@@ -1643,6 +1514,78 @@
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m109",
+      "type": "trojan",
+      "server": "66.212.28.12",
+      "port": 8620,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m110",
+      "type": "trojan",
+      "server": "66.212.28.12",
+      "port": 3756,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m111",
+      "type": "trojan",
+      "server": "t07.emfast.top",
+      "port": 8620,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m112",
+      "type": "trojan",
+      "server": "66.212.28.12",
+      "port": 3756,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    },
+    {
+      "name": "m113",
+      "type": "trojan",
+      "server": "218.102.165.5",
+      "port": 16706,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "2229a0db-0fc1-4523-bc85-94c1c8dd3b83"
+    },
+    {
+      "name": "m114",
+      "type": "trojan",
+      "server": "176.122.173.224",
+      "port": 443,
+      "network": "tcp",
+      "tls": true,
+      "servername": "speedtest.net",
+      "skip-cert-verify": true,
+      "client-fingerprint": "chrome",
+      "password": "a75243d0f5c2e31bd6c8c118b4f6442f81ad"
     },
     {
       "name": "m115",
@@ -1671,8 +1614,8 @@
     {
       "name": "m117",
       "type": "trojan",
-      "server": "t07.emfast.top",
-      "port": 8620,
+      "server": "t06.emfast.top",
+      "port": 3756,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
@@ -1684,7 +1627,7 @@
       "name": "m118",
       "type": "trojan",
       "server": "66.212.28.12",
-      "port": 3756,
+      "port": 8620,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
@@ -1695,19 +1638,7 @@
     {
       "name": "m119",
       "type": "trojan",
-      "server": "t07.emfast.top",
-      "port": 8620,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
-    },
-    {
-      "name": "m120",
-      "type": "trojan",
-      "server": "66.212.28.12",
+      "server": "t06.emfast.top",
       "port": 3756,
       "network": "tcp",
       "tls": true,
@@ -1717,35 +1648,19 @@
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"
     },
     {
-      "name": "m121",
+      "name": "m120",
       "type": "vless",
-      "server": "47.77.239.41",
+      "server": "91.199.84.134",
       "port": 443,
       "network": "tcp",
       "tls": true,
       "servername": "speedtest.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "uuid": "cb42c4e1-bf58-4236-b2ca-80683b1f2562",
-      "flow": "xtls-rprx-vision"
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
-      "name": "m122",
-      "type": "vless",
-      "server": "138.124.86.230",
-      "port": 48115,
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "138-124-86-230-sslip-io"
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "edge",
-      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    },
-    {
-      "name": "m123",
+      "name": "m121",
       "type": "vless",
       "server": "138.124.86.230",
       "port": 48115,
@@ -1758,58 +1673,6 @@
       "skip-cert-verify": true,
       "client-fingerprint": "safari",
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    },
-    {
-      "name": "m124",
-      "type": "vless",
-      "server": "216.106.187.170",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "name": "m125",
-      "type": "vless",
-      "server": "138.124.86.230",
-      "port": 48115,
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "138-124-86-230-sslip-io"
-      },
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    },
-    {
-      "name": "m126",
-      "type": "vless",
-      "server": "103.246.248.3",
-      "port": 443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "firefox",
-      "uuid": "2268adb8-613b-42ec-85d4-abc53051517b"
-    },
-    {
-      "name": "m127",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "port": 8443,
-      "network": "tcp",
-      "tls": true,
-      "servername": "speedtest.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "flow": "xtls-rprx-vision"
     }
   ],
   "proxy-groups": [
@@ -1950,12 +1813,6 @@
         "m119",
         "m120",
         "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127",
         "DIRECT"
       ]
     },
@@ -2084,13 +1941,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": 180,
@@ -2221,13 +2072,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.eu-west-3.amazonaws.com",
       "interval": 300,
@@ -2358,13 +2203,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.eu-central-1.amazonaws.com",
       "interval": 300,
@@ -2495,13 +2334,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.eu-north-1.amazonaws.com",
       "interval": 300,
@@ -2632,13 +2465,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.us-east-1.amazonaws.com",
       "interval": 300,
@@ -2769,13 +2596,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.us-east-2.amazonaws.com",
       "interval": 300,
@@ -2906,13 +2727,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.us-west-1.amazonaws.com",
       "interval": 300,
@@ -3043,13 +2858,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.us-west-2.amazonaws.com",
       "interval": 300,
@@ -3180,13 +2989,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.ap-northeast-1.amazonaws.com",
       "interval": 300,
@@ -3317,13 +3120,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.ap-northeast-2.amazonaws.com",
       "interval": 300,
@@ -3454,13 +3251,7 @@
         "m118",
         "m119",
         "m120",
-        "m121",
-        "m122",
-        "m123",
-        "m124",
-        "m125",
-        "m126",
-        "m127"
+        "m121"
       ],
       "url": "https://dynamodb.ap-southeast-2.amazonaws.com",
       "interval": 300,
